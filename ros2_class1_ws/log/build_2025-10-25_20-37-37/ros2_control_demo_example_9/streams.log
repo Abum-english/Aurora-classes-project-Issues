@@ -1,0 +1,79 @@
+[0.088s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_9 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9
+[0.374s] -- The CXX compiler identification is GNU 11.4.0
+[0.375s] -- Detecting CXX compiler ABI info
+[0.517s] -- Detecting CXX compiler ABI info - done
+[0.527s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.527s] -- Detecting CXX compile features
+[0.530s] -- Detecting CXX compile features - done
+[0.544s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.787s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.898s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.943s] -- Found hardware_interface: 2.52.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[1.015s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.024s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.040s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.063s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.092s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.459s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.465s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.521s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.599s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.602s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.622s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.625s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.635s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[1.649s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.661s] -- Looking for C++ include pthread.h
+[1.851s] -- Looking for C++ include pthread.h - found
+[1.851s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.000s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.001s] -- Found Threads: TRUE  
+[2.101s] -- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[3.624s] -- Configuring done
+[3.639s] -- Generating done
+[3.643s] -- Build files have been written to: /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9
+[3.654s] Invoked command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_9 -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9
+[3.656s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9 -- -j12 -l12
+[3.712s] [ 50%] [32mBuilding CXX object CMakeFiles/ros2_control_demo_example_9.dir/hardware/rrbot.cpp.o[0m
+[7.382s] [100%] [32m[1mLinking CXX shared library libros2_control_demo_example_9.so[0m
+[7.523s] [100%] Built target ros2_control_demo_example_9
+[7.533s] Invoked command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9 -- -j12 -l12
+[7.535s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9
+[7.543s] -- Install configuration: ""
+[7.544s] -- Execute custom install script
+[7.544s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9//ros2_control_demo_example_9.xml
+[7.554s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/include/ros2_control_demo_example_9/ros2_control_demo_example_9/rrbot.hpp
+[7.564s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/launch/view_robot.launch.py
+[7.573s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/ros2_control/rrbot.ros2_control.xacro
+[7.584s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/urdf/rrbot.urdf.xacro
+[7.592s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/gazebo/rrbot.gazebo.xacro
+[7.603s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/launch/rrbot.launch.py
+[7.612s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/launch/rrbot_gazebo.launch.py
+[7.621s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/launch/test_forward_position_controller.launch.py
+[7.631s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/config/rrbot_controllers.yaml
+[7.640s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/config/rrbot_forward_position_publisher.yaml
+[7.649s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/environment/library_path.sh
+[7.658s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/environment/library_path.dsv
+[7.667s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ament_index/resource_index/package_run_dependencies/ros2_control_demo_example_9
+[7.675s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ament_index/resource_index/parent_prefix_path/ros2_control_demo_example_9
+[7.683s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/environment/ament_prefix_path.sh
+[7.692s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/environment/ament_prefix_path.dsv
+[7.700s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/environment/path.sh
+[7.709s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/environment/path.dsv
+[7.718s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/local_setup.bash
+[7.726s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/local_setup.sh
+[7.735s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/local_setup.zsh
+[7.744s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/local_setup.dsv
+[7.753s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/package.dsv
+[7.761s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ament_index/resource_index/packages/ros2_control_demo_example_9
+[7.770s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/ros2_control_demo_example_9
+[7.779s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/cmake/ament_cmake_export_targets-extras.cmake
+[7.788s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/cmake/ament_cmake_export_dependencies-extras.cmake
+[7.796s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/cmake/ros2_control_demo_example_9Config.cmake
+[7.805s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/cmake/ros2_control_demo_example_9Config-version.cmake
+[7.813s] -- Symlinking: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/package.xml
+[7.822s] -- Installing: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/lib/libros2_control_demo_example_9.so
+[7.823s] -- Set runtime path of "/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/lib/libros2_control_demo_example_9.so" to ""
+[7.823s] -- Installing: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/cmake/export_ros2_control_demo_example_9Export.cmake
+[7.823s] -- Installing: /home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_9/share/ros2_control_demo_example_9/cmake/export_ros2_control_demo_example_9Export-noconfig.cmake
+[7.826s] Invoked command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_9

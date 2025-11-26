@@ -1,0 +1,22 @@
+[0.126s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_11': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_11 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_11
+[0.218s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.925s] [31mCMake Error at CMakeLists.txt:23 (find_package):
+[0.926s]   By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this
+[0.926s]   project has asked CMake to find a package configuration file provided by
+[0.926s]   "hardware_interface", but CMake did not find one.
+[0.926s] 
+[0.935s]   Could not find a package configuration file provided by
+[0.935s]   "hardware_interface" with any of the following names:
+[0.935s] 
+[0.940s]     hardware_interfaceConfig.cmake
+[0.940s]     hardware_interface-config.cmake
+[0.940s] 
+[0.940s]   Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or
+[0.941s]   set "hardware_interface_DIR" to a directory containing one of the above
+[0.941s]   files.  If "hardware_interface" provides a separate development package or
+[0.941s]   SDK, be sure it has been installed.
+[0.941s] 
+[0.941s] [0m
+[0.954s] -- Configuring incomplete, errors occurred!
+[0.954s] See also "/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_11/CMakeFiles/CMakeOutput.log".
+[1.084s] Invoked command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_11' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_11 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_11

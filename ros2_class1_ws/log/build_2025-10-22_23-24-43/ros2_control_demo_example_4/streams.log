@@ -1,0 +1,29 @@
+[0.060s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_4': AMENT_PREFIX_PATH=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_description:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_4 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_4
+[0.221s] -- The CXX compiler identification is GNU 11.4.0
+[0.245s] -- Detecting CXX compiler ABI info
+[0.498s] -- Detecting CXX compiler ABI info - done
+[0.534s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.534s] -- Detecting CXX compile features
+[0.535s] -- Detecting CXX compile features - done
+[0.541s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.943s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.190s] -- Configuring incomplete, errors occurred!
+[1.190s] See also "/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_4/CMakeFiles/CMakeOutput.log".
+[1.191s] [31mCMake Error at CMakeLists.txt:23 (find_package):
+[1.191s]   By not providing "Findhardware_interface.cmake" in CMAKE_MODULE_PATH this
+[1.191s]   project has asked CMake to find a package configuration file provided by
+[1.191s]   "hardware_interface", but CMake did not find one.
+[1.191s] 
+[1.191s]   Could not find a package configuration file provided by
+[1.191s]   "hardware_interface" with any of the following names:
+[1.191s] 
+[1.191s]     hardware_interfaceConfig.cmake
+[1.191s]     hardware_interface-config.cmake
+[1.191s] 
+[1.194s]   Add the installation prefix of "hardware_interface" to CMAKE_PREFIX_PATH or
+[1.194s]   set "hardware_interface_DIR" to a directory containing one of the above
+[1.194s]   files.  If "hardware_interface" provides a separate development package or
+[1.194s]   SDK, be sure it has been installed.
+[1.194s] 
+[1.194s] [0m
+[1.220s] Invoked command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_4' returned '1': AMENT_PREFIX_PATH=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_description:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_description:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_4 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_4

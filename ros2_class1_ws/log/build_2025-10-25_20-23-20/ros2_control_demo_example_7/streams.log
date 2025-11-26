@@ -1,0 +1,35 @@
+[0.133s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_7 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_7
+[7.999s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[8.000s] -- Found pluginlib: 5.1.0 (/opt/ros/humble/share/pluginlib/cmake)
+[8.000s] -- Found hardware_interface: 2.52.0 (/opt/ros/humble/share/hardware_interface/cmake)
+[8.000s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[8.000s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[8.000s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[8.000s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[8.000s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[8.000s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[8.000s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[8.000s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.000s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[8.000s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.000s] -- Found FastRTPS: /opt/ros/humble/include  
+[8.000s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.001s] -- Found TinyXML2 via Config file: TinyXML2_DIR-NOTFOUND
+[8.001s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.001s] -- Looking for C++ include pthread.h
+[8.001s] -- Looking for C++ include pthread.h - found
+[8.001s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[8.001s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[8.001s] -- Found Threads: TRUE  
+[8.001s] -- Found kdl_parser: 2.6.4 (/opt/ros/humble/share/kdl_parser/cmake)
+[8.001s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[8.001s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[8.001s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[8.006s] -- Found controller_interface: 2.52.0 (/opt/ros/humble/share/controller_interface/cmake)
+[8.006s] -- Found realtime_tools: 2.14.1 (/opt/ros/humble/share/realtime_tools/cmake)
+[8.006s] -- Found ament_cmake_pytest: 1.3.12 (/opt/ros/humble/share/ament_cmake_pytest/cmake)
+[8.216s] -- Configuring done
+[8.252s] -- Generating done
+[8.257s] -- Build files have been written to: /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_7
+[8.286s] Invoked command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_7' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/chimalobi/Documents/ros2_class1_ws/src/ros2_control_demos/example_7 -DCMAKE_INSTALL_PREFIX=/home/chimalobi/Documents/ros2_class1_ws/install/ros2_control_demo_example_7
+[8.287s] Invoking command in '/home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_7': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/chimalobi/Documents/ros2_class1_ws/build/ros2_control_demo_example_7 -- -j12 -l12
